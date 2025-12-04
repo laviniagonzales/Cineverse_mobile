@@ -48,6 +48,18 @@ Foi construído com foco em aprendizado, boas práticas e organização visual, 
 
 ---
 
+## 📱 *Funcionalidades*
+
+✔️ Pesquisar filmes e séries
+✔️ Visualizar detalhes (sinopse, nota, elenco, trailer, pôster…)
+✔️ Autenticação com Firebase
+✔️ Favoritar conteúdos
+✔️ Histórico de visualizações
+✔️ Carregamento otimizado com cache e imagens da TMDB
+✔️ Interface moderna e intuitiva
+
+---
+
 ## 📂 Estrutura do Projeto
 
 Cineverse/
@@ -73,6 +85,41 @@ Cineverse/
 3. Seleção de filme  
 4. Tela de detalhes  
 5. Opção de favoritos  
+
+---
+
+## 🎥 *Integração com TMDB*
+
+O app consome os endpoints públicos do TMDB para obter:
+
+* Filmes populares
+* Séries populares
+* Em alta
+* Busca
+* Detalhes
+* Elenco
+* Imagens
+
+## 🖼 *UI / UX*
+
+O projeto segue:
+
+* Layouts modernos
+* Paleta baseada em temas escuros e claros
+* Material Design 3
+* Animações suaves (se implementadas)
+
+---
+
+## 🛠 *Build e Execução*
+
+1. Abrir o projeto no *Android Studio*
+2. Conectar emulador ou dispositivo físico
+3. Rodar:
+
+
+Run > Run 'app'
+
 
 ---
 

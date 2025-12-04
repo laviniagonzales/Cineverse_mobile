@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1067477561398",
+    "project_id": "cineverse-5006f",
+    "storage_bucket": "cineverse-5006f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067477561398:android:e4a18f11b278125601e897",
+        "android_client_info": {
+          "package_name": "com.example.cineverse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCipK4mKgx-A6qQnU1B0dTSdm3jprkBzgU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

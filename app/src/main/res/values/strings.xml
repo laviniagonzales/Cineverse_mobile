@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Cineverse</string>
+
+    <!-- Adicionar as strings que faltam -->
+    <string name="movie_title">Título do Filme</string>
+    <string name="poster_desc">Poster do filme</string>
+
+        <string name="poster_filme">Poster do filme</string>
+        <string name="botao_voltar">Voltar</string>
+
+
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/cine_black"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/optionAction"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ação"
+        android:textColor="@color/cine_white"
+        android:textSize="18sp"
+        android:padding="12dp" />
+
+    <TextView
+        android:id="@+id/optionAventura"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aventura"
+        android:textColor="@color/cine_white"
+        android:textSize="18sp"
+        android:padding="12dp" />
+
+    <TextView
+        android:id="@+id/optionSuspense"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Suspense"
+        android:textColor="@color/cine_white"
+        android:textSize="18sp"
+        android:padding="12dp" />
+
+    <TextView
+        android:id="@+id/optionComedy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Comédia"
+        android:textColor="@color/cine_white"
+        android:textSize="18sp"
+        android:padding="12dp" />
+
+    <TextView
+        android:id="@+id/optionTerror"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Terror"
+        android:textColor="@color/cine_white"
+        android:textSize="18sp"
+        android:padding="12dp" />
+
+</LinearLayout>

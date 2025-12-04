@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/cine_black">
+
+    <TextView
+        android:id="@+id/optionUSA"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Estados Unidos (US)"
+        android:textColor="@color/cine_white"
+        android:textSize="18sp"
+        android:padding="12dp" />
+
+    <TextView
+        android:id="@+id/optionUK"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reino Unido (GB)"
+        android:textColor="@color/cine_white"
+        android:textSize="18sp"
+        android:padding="12dp" />
+
+    <TextView
+        android:id="@+id/optionBrazil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Brasil (BR)"
+        android:textColor="@color/cine_white"
+        android:textSize="18sp"
+        android:padding="12dp" />
+
+    <TextView
+        android:id="@+id/optionFrance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="França (FR)"
+        android:textColor="@color/cine_white"
+        android:textSize="18sp"
+        android:padding="12dp" />
+
+    <TextView
+        android:id="@+id/optionJapan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Japão (JP)"
+        android:textColor="@color/cine_white"
+        android:textSize="18sp"
+        android:padding="12dp" />
+
+    <TextView
+        android:id="@+id/optionIndia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Índia (IN)"
+        android:textColor="@color/cine_white"
+        android:textSize="18sp"
+        android:padding="12dp" />
+
+    <TextView
+        android:id="@+id/optionWorld"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resto do Mundo"
+        android:textColor="@color/cine_white"
+        android:textSize="18sp"
+        android:padding="12dp" />
+</LinearLayout>
